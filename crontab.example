@@ -1,0 +1,14 @@
+# Install with: crontab crontab.example  (adjust paths)
+# 10 posts/day
+0 8 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+30 9 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+0 11 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+30 12 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+0 14 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+30 15 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+0 17 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+30 18 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+0 20 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+30 21 * * * cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python post.py >> bot.log 2>&1
+# Weekly refill: 70 new one-liners every Sunday 07:00
+0 7 * * 0 cd /path/to/pentest-oneliner-bot && set -a && . ./.env && set +a && .venv/bin/python generate.py 70 >> bot.log 2>&1
